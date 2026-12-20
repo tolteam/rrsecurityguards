@@ -270,15 +270,10 @@ export default function Home() {
             {/* Left – Copy */}
             <div className="max-w-xl">
               <h1 className="text-4xl md:text-5xl lg:text-[50px] font-semibold text-white leading-[1.1] tracking-[-3.5px]">
-                Security Guard Services in Orange, CA: Armed &amp; Unarmed Guards
+                Orange County Security Guard Services: Armed &amp; Unarmed Officers
               </h1>
               <p className="mt-5 text-base text-gray-300 font-light leading-relaxed">
-                Licensed and insured security guard services in Orange and
-                Orange County. Our armed and unarmed security guards protect
-                businesses, residential communities, construction sites, and
-                events with fast response and professional officers, including
-                event security for concerts, corporate functions, and private
-                gatherings.
+                Licensed and insured security guard services in Orange, CA and across Orange County. Our armed and unarmed security guards protect businesses, residential communities, and commercial properties with fast response and professional officers.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a href="tel:19498187712" className="btn btn-primary">
@@ -751,7 +746,7 @@ export default function Home() {
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-10">
               <h2 className="text-3xl md:text-4xl font-semibold text-[var(--color-text)]">
-                Frequently Asked Questions About Our Security Services
+                Questions About Armed and Unarmed Security Guards
               </h2>
               <p className="mt-3 text-base text-[var(--color-text-muted)] font-light">
                 Everything you need to know before hiring a security guard in
