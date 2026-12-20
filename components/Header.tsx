@@ -45,16 +45,6 @@ const industryLinks = [
   { href: "/industries/religious-institutions", label: "Religious Institutions" },
 ];
 
-const locationLinks = [
-  { href: "/locations/orange-county", label: "Orange County" },
-  { href: "/locations/los-angeles-county", label: "Los Angeles County" },
-  { href: "/locations/riverside-county", label: "Riverside County" },
-  { href: "/locations/san-diego-county", label: "San Diego County" },
-  { href: "/locations/san-bernardino-county", label: "San Bernardino County" },
-  { href: "/locations/sacramento-county", label: "Sacramento County" },
-  { href: "/locations/san-francisco-bay-area", label: "SF Bay Area" },
-];
-
 interface DropdownMenuProps {
   id: string;
   label: string;
@@ -153,7 +143,6 @@ export default function Header() {
   const navDropdowns = [
     { id: "services", label: "Services", href: "/services", items: serviceLinks },
     { id: "industries", label: "Industries", href: "/industries", items: industryLinks },
-    { id: "locations", label: "Locations", href: "/locations", items: locationLinks },
   ];
 
   return (

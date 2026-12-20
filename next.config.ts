@@ -31,6 +31,10 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Pruned /locations tree (2026-12-19): 301 to the closest service page / home
+      { source: "/locations", destination: "/", permanent: true },
+      { source: "/locations/:city/:service(armed-security|unarmed-security|mobile-patrol|fire-watch|construction-security|event-security|executive-protection|residential-security|loss-prevention)", destination: "/services/:service", permanent: true },
+      { source: "/locations/:path*", destination: "/", permanent: true },
       // Legacy WordPress URL redirects
       {
         source: "/licensed-security-guard-services-irvine-ca",

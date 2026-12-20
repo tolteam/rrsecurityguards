@@ -673,9 +673,8 @@ export default function Home() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {serviceAreas.map((area) => (
-              <Link
+              <div
                 key={area.name}
-                href={`/locations/${area.slug}`}
                 className="card-hover bg-white rounded-xl overflow-hidden border border-gray-100 group block"
               >
                 <div className="relative h-48">
@@ -696,11 +695,8 @@ export default function Home() {
                   <p className="text-sm text-[var(--color-text-muted)] font-light leading-relaxed">
                     {area.description}
                   </p>
-                  <span className="inline-block mt-3 text-sm font-semibold text-[var(--color-primary)] group-hover:underline">
-                    View Cities →
-                  </span>
                 </div>
-              </Link>
+              </div>
             ))}
           </div>
         </div>

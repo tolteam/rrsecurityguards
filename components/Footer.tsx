@@ -2,24 +2,24 @@ import Link from "next/link";
 import Image from "next/image";
 
 const serviceAreas = [
-  { label: "Orange County", href: "/locations/orange-county" },
-  { label: "Riverside County", href: "/locations/riverside-county" },
-  { label: "San Diego County", href: "/locations/san-diego-county" },
-  { label: "San Bernardino County", href: "/locations/san-bernardino-county" },
-  { label: "Los Angeles County", href: "/locations/los-angeles-county" },
-  { label: "Sacramento County", href: "/locations/sacramento-county" },
+  { label: "Orange County" },
+  { label: "Riverside County" },
+  { label: "San Diego County" },
+  { label: "San Bernardino County" },
+  { label: "Los Angeles County" },
+  { label: "Sacramento County" },
 ];
 
 const popularCities1 = [
-  { label: "Irvine", href: "/locations/irvine" },
-  { label: "Anaheim", href: "/locations/anaheim" },
-  { label: "Santa Ana", href: "/locations/santa-ana" },
-  { label: "Costa Mesa", href: "/locations/costa-mesa" },
+  { label: "Irvine" },
+  { label: "Anaheim" },
+  { label: "Santa Ana" },
+  { label: "Costa Mesa" },
 ];
 const popularCities2 = [
-  { label: "Newport Beach", href: "/locations/newport-beach" },
-  { label: "Tustin", href: "/locations/tustin" },
-  { label: "Riverside", href: "/locations/riverside" },
+  { label: "Newport Beach" },
+  { label: "Tustin" },
+  { label: "Riverside" },
 ];
 
 const quickLinks = [
@@ -91,14 +91,7 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2.5">
                 {serviceAreas.map((area) => (
-                  <li key={area.href}>
-                    <Link
-                      href={area.href}
-                      className="text-sm text-gray-400 hover:text-white transition-colors"
-                    >
-                      {area.label}
-                    </Link>
-                  </li>
+                  <li key={area.label} className="text-sm text-gray-400">{area.label}</li>
                 ))}
               </ul>
             </div>
@@ -110,14 +103,7 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2.5">
                 {popularCities1.map((city) => (
-                  <li key={city.href}>
-                    <Link
-                      href={city.href}
-                      className="text-sm text-gray-400 hover:text-white transition-colors"
-                    >
-                      {city.label}
-                    </Link>
-                  </li>
+                  <li key={city.label} className="text-sm text-gray-400">{city.label}</li>
                 ))}
               </ul>
             </div>
@@ -129,14 +115,7 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2.5">
                 {popularCities2.map((city) => (
-                  <li key={city.href}>
-                    <Link
-                      href={city.href}
-                      className="text-sm text-gray-400 hover:text-white transition-colors"
-                    >
-                      {city.label}
-                    </Link>
-                  </li>
+                  <li key={city.label} className="text-sm text-gray-400">{city.label}</li>
                 ))}
               </ul>
             </div>
