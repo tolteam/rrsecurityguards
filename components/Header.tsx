@@ -28,7 +28,7 @@ const serviceLinks = [
   { href: "/services/mobile-patrol", label: "Mobile Patrol" },
   { href: "/services/fire-watch", label: "Fire Watch" },
   { href: "/services/construction-security", label: "Construction Security" },
-  { href: "/services/event-security", label: "Event Security" },
+  { href: "/services/events", label: "Event Security" },
   { href: "/services/executive-protection", label: "Executive Protection" },
   { href: "/services/residential-security", label: "Residential Security" },
   { href: "/services/loss-prevention", label: "Loss Prevention" },

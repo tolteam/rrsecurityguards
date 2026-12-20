@@ -82,7 +82,7 @@ const services = [
   },
   {
     title: "Event Security",
-    slug: "event-security",
+    slug: "events",
     image: `/images/services/event-security.webp`,
     features: [
       "Crowd Management",
@@ -131,7 +131,7 @@ const additionalServices = [
   },
   {
     title: "Event Security",
-    slug: "event-security",
+    slug: "events",
     image: `/images/services/event-security-2.webp`,
     features: [
       "Private Events & Parties",

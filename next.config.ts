@@ -33,9 +33,13 @@ const nextConfig: NextConfig = {
     return [
       // Article moved into the armed-security silo (2026-12-19)
       { source: "/services/armed-vs-unarmed-security-guards-orange-county", destination: "/services/armed-security/armed-vs-unarmed-security-guards", permanent: true },
+      // Event slug cleanup (2026-12-20)
+      { source: "/services/event-security", destination: "/services/events", permanent: true },
+      { source: "/services/event-security/:path*", destination: "/services/events/:path*", permanent: true },
+      { source: "/locations/:city/event-security", destination: "/services/events", permanent: true },
       // Pruned /locations tree (2026-12-19): 301 to the closest service page / home
       { source: "/locations", destination: "/", permanent: true },
-      { source: "/locations/:city/:service(armed-security|unarmed-security|mobile-patrol|fire-watch|construction-security|event-security|executive-protection|residential-security|loss-prevention)", destination: "/services/:service", permanent: true },
+      { source: "/locations/:city/:service(armed-security|unarmed-security|mobile-patrol|fire-watch|construction-security|events|executive-protection|residential-security|loss-prevention)", destination: "/services/:service", permanent: true },
       { source: "/locations/:path*", destination: "/", permanent: true },
       // Legacy WordPress URL redirects
       {

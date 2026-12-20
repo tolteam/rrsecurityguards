@@ -352,7 +352,7 @@ export const SERVICES: ServiceData[] = [
       "Get a custom security plan for your project — we serve construction sites throughout California.",
   },
   {
-    slug: "event-security",
+    slug: "events",
     title: "Event Security Services",
     shortTitle: "Event Security",
     h1: "Event Security Services in Southern California",
