@@ -70,6 +70,28 @@ const services = [
     ],
   },
   {
+    title: "Live Video Monitoring",
+    slug: "live-video-monitoring",
+    image: `/images/services/mobile-patrol.webp`,
+    features: [
+      "Live Camera Watching",
+      "Alarm Verification",
+      "Works With Existing Cameras",
+      "Pairs With Mobile Patrol",
+    ],
+  },
+  {
+    title: "Temporary Security Guards",
+    slug: "temporary-security",
+    image: `/images/services/commercial-security.webp`,
+    features: [
+      "Short-Term & Project Coverage",
+      "Emergency & Same-Day Requests",
+      "Licensed California Guards",
+      "Armed or Unarmed",
+    ],
+  },
+  {
     title: "Construction Site Security",
     slug: "construction-security",
     image: `/images/services/construction-security.webp`,

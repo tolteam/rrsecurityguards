@@ -8,6 +8,8 @@ export const SERVICE_SLUGS = [
   "unarmed-security",
   "mobile-patrol",
   "fire-watch",
+  "live-video-monitoring",
+  "temporary-security",
   "construction-security",
   "events",
   "executive-protection",

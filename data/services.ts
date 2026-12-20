@@ -22,6 +22,7 @@ export interface ServiceData {
   whyPoints: { heading: string; body: string }[];
   industries: string[]; // Industries this service applies to
   faqs: { q: string; a: string }[];
+  body?: { heading: string; paragraphs: string[] }[]; // optional long-form sections
   ctaHeading: string;
   ctaSubtitle: string;
 }
@@ -286,6 +287,195 @@ export const SERVICES: ServiceData[] = [
     ctaHeading: "Need Fire Watch Coverage Now?",
     ctaSubtitle:
       "We offer rapid deployment fire watch services 24/7 across California. Call us for immediate assistance.",
+  },
+  {
+    slug: "live-video-monitoring",
+    title: "Live Video Monitoring",
+    shortTitle: "Live Video Monitoring",
+    h1: "Live Video Monitoring Security for California Properties",
+    metaTitle: "Remote Video Surveillance Guards & Live Monitoring",
+    metaDescription:
+      "Trained guards watch your cameras live and act on what they see. Remote video surveillance for lots, sites and buildings across California. Get a quote.",
+    heroTagline:
+      "Remote video surveillance guards who watch your cameras in real time, verify what is happening and respond — so an incident is caught while it is still happening.",
+    image: `/images/services/mobile-patrol.webp`,
+    features: [
+      "Live Camera Watching by Trained Staff",
+      "Alarm & Motion Event Verification",
+      "Works With Your Existing Cameras",
+      "Pairs With Mobile Patrol Response",
+      "After-Hours & Overnight Coverage",
+      "Incident Reports & Video Evidence",
+    ],
+    whyTitle: "Why Property Owners Choose Live Video Monitoring",
+    whyPoints: [
+      {
+        heading: "Incidents Are Caught As They Happen",
+        body: "Recorded footage only tells you what went wrong after the damage is done. With live video monitoring security, a person is actually watching, so trespassers, loitering and break-ins can be challenged or escalated immediately.",
+      },
+      {
+        heading: "Fewer False Alarms",
+        body: "Motion alerts from unmonitored cameras are often wind, animals or headlights. A trained operator looks at the live view first and only escalates real events, so you are not paying for responses to nothing.",
+      },
+      {
+        heading: "Coverage Where Posted Guards Are Hard To Justify",
+        body: "Large lots, storage yards, vacant buildings and remote sites can be expensive to staff around the clock. Remote video surveillance guards extend coverage of many camera views at a fraction of the cost of a guard at every corner.",
+      },
+      {
+        heading: "A Record You Can Use",
+        body: "Every notable event is written up with the time, what was seen and the action taken, which supports insurance claims, property-manager follow-up and conversations with law enforcement.",
+      },
+    ],
+    industries: [
+      "Construction Sites",
+      "Parking Lots & Garages",
+      "Warehouses & Yards",
+      "Vacant & Commercial Buildings",
+      "Apartment & HOA Communities",
+      "Retail Centers",
+    ],
+    body: [
+      {
+        heading: "What Is Live Video Monitoring?",
+        paragraphs: [
+          "Live video monitoring is a security service in which trained personnel watch live feeds from your surveillance cameras, verify what they see and take action. It is different from simply owning cameras that record to a hard drive. Recorded video is useful for investigations, but it does not stop anything. A monitored system adds a human decision-maker between the camera and the incident.",
+          "When something unusual happens, such as a person climbing a fence, a vehicle entering a closed lot or someone lingering near equipment, the operator confirms it on camera. Depending on the instructions we set up with you, the next step may be a live audio warning where your system supports it, dispatching a patrol officer, contacting you or your property manager, or calling the police.",
+        ],
+      },
+      {
+        heading: "How Remote Video Surveillance Guards Work With Your Site",
+        paragraphs: [
+          "We start by reviewing your property, your existing cameras and the times of day you are most exposed. Most clients are concerned about nights, weekends and holidays, when nobody is on site. Together we define what counts as a reportable event, who gets called and in what order, and what the guard should do for each type of event.",
+          "From there, monitoring runs on those written instructions. Because the operator follows a defined escalation plan rather than improvising, responses stay consistent from one shift to the next. Where a physical response is needed, live monitoring pairs naturally with our mobile patrol service, so an officer can be sent to a location that has already been verified on camera instead of driving to a false alert.",
+        ],
+      },
+      {
+        heading: "Where Live Monitoring Fits Best",
+        paragraphs: [
+          "Live monitoring is a strong fit for construction sites with equipment and materials left overnight, vacant buildings, commercial parking lots and garages, storage and equipment yards, and apartment or HOA common areas. It also works as a layer on top of a posted guard, giving the officer more eyes on areas they cannot walk constantly.",
+          "It is not a replacement for every kind of protection. If you need someone to physically control access, check IDs or provide a visible deterrent at an entrance, a posted guard is still the right tool. Many properties combine the two, using armed or unarmed guards at key points and video monitoring for the rest of the property. We will tell you honestly which mix makes sense when we scope your site.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is live video monitoring security?",
+        a: "It is a service where trained security staff watch your cameras in real time, verify events and follow an agreed plan to respond, rather than just recording footage for later review.",
+      },
+      {
+        q: "Can you monitor the cameras I already have?",
+        a: "In many cases yes. It depends on the type of cameras and recorder and whether they can be accessed remotely. Tell us what you have in the quote request and we will confirm what is workable.",
+      },
+      {
+        q: "What happens when you see something suspicious?",
+        a: "We follow the escalation plan set up for your property. That can include contacting you or your manager, sending a patrol officer, or calling law enforcement, depending on what was seen.",
+      },
+      {
+        q: "Is remote video surveillance cheaper than a posted guard?",
+        a: "It is often more economical for large or low-traffic areas because one operator can watch many camera views. Pricing depends on the number of cameras and hours covered, so request a quote for your property.",
+      },
+      {
+        q: "Can live monitoring be combined with patrol or on-site guards?",
+        a: "Yes. Many clients pair monitoring with mobile patrol or a posted guard so there is both eyes on the cameras and a physical response when needed.",
+      },
+    ],
+    ctaHeading: "Want Someone Watching Your Cameras?",
+    ctaSubtitle:
+      "Tell us about your property and cameras and we will recommend a live video monitoring plan. Request a free quote today.",
+  },
+  {
+    slug: "temporary-security",
+    title: "Temporary Security Guards",
+    shortTitle: "Temporary Security",
+    h1: "Temporary Security Guards for Short-Term and Urgent Needs",
+    metaTitle: "Emergency & Same-Day Security Guards in California",
+    metaDescription:
+      "Need guards for a few days, a project or a sudden problem? We place licensed temporary security guards fast, often same day. Request a quote now.",
+    heroTagline:
+      "Licensed temporary security guards for short-term projects, urgent situations and coverage gaps — placed quickly, with no long-term commitment required for the situation at hand.",
+    image: `/images/services/commercial-security.webp`,
+    features: [
+      "Short-Term & Project-Based Coverage",
+      "Emergency & Same-Day Requests",
+      "Licensed California Guards",
+      "Coverage for Staff Shortages",
+      "Armed or Unarmed Options",
+      "Easy Scale-Up or Wind-Down",
+    ],
+    whyTitle: "When Temporary Security Guards Make Sense",
+    whyPoints: [
+      {
+        heading: "Sudden Incidents",
+        body: "After a break-in, vandalism, a fire, a flood or a threat against your property, you may need guards right away while repairs, insurance and permanent plans are sorted out. Emergency security guards put a visible presence on site quickly.",
+      },
+      {
+        heading: "Special Projects & Events",
+        body: "Renovations, move-outs, product launches, film shoots and one-off gatherings often need security for days or weeks, not a standing contract. Temporary coverage matches the length of the job.",
+      },
+      {
+        heading: "Coverage Gaps",
+        body: "If your current guard calls out, your provider drops a shift or you are between vendors, a temporary placement keeps the post covered so the property is never unattended.",
+      },
+      {
+        heading: "Labor Disputes & Heightened Risk Periods",
+        body: "Periods of tension, evictions, closures or other elevated risk can call for extra guards for a defined window. We staff to the risk and then scale back when it passes.",
+      },
+    ],
+    industries: [
+      "Construction Sites",
+      "Commercial & Office Buildings",
+      "Retail & Shopping Centers",
+      "Warehouses",
+      "Apartment & HOA Communities",
+      "Private & Corporate Events",
+    ],
+    body: [
+      {
+        heading: "What Are Temporary Security Guards?",
+        paragraphs: [
+          "Temporary security guards are licensed officers assigned to your property for a limited, defined period instead of an ongoing contract. The engagement might last one night, a weekend, a few weeks or until a specific project finishes. The officers wear the same professional uniform and follow the same written post orders as any other post we staff.",
+          "Because the need is usually unexpected or short-lived, speed and clear scoping matter more than long paperwork. We ask a few direct questions: where the property is, what you are worried about, what hours you need covered and whether an armed or unarmed officer is appropriate. Then we confirm staffing and give you a start time.",
+        ],
+      },
+      {
+        heading: "Emergency and Same-Day Security Guards",
+        paragraphs: [
+          "When something has already gone wrong, hours matter. We prioritize urgent requests and, in many cases, can place emergency security guards the same day, depending on location and availability. If you call early, your chances improve, and we will be upfront if a specific time cannot be met rather than promising something we cannot deliver.",
+          "On arrival, the officer walks the property, notes vulnerable points such as open doors, damaged fences or unlit areas, and begins a log of activity. You receive reporting on what happened during the shift so that you can brief your insurer, manager or the police if needed.",
+        ],
+      },
+      {
+        heading: "Moving From Temporary to Ongoing Coverage",
+        paragraphs: [
+          "Some temporary placements end cleanly when the project does. Others show that a property needs a longer-term plan. If that is the case, we can convert the post into a regular schedule, add mobile patrol or live video monitoring, or change the guard type, without starting your vetting over from scratch. There is no obligation to do so, and the decision is yours.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How quickly can you provide temporary security guards?",
+        a: "Many urgent requests can be staffed the same day, depending on location and shift length. Call or submit the quote form with your address and hours and we will confirm what is possible.",
+      },
+      {
+        q: "How long can a temporary guard stay on site?",
+        a: "As long as you need. Placements can be a single shift, several days, or weeks. If the need extends, we simply continue the post.",
+      },
+      {
+        q: "Are temporary guards licensed?",
+        a: "Yes. Guards we place are licensed to work as security officers in California, and armed posts require the additional armed credentials.",
+      },
+      {
+        q: "Can I choose between armed and unarmed temporary guards?",
+        a: "Yes. We will help you decide based on the risk at your property. See our armed and unarmed security pages for the difference.",
+      },
+      {
+        q: "Do I need a long-term contract for temporary security?",
+        a: "No. Temporary coverage is scoped to the specific period or project. Terms are confirmed when we quote the job.",
+      },
+    ],
+    ctaHeading: "Need Security Guards Right Away?",
+    ctaSubtitle:
+      "Tell us the address, the hours and what is going on, and we will work on getting temporary or emergency guards to you quickly.",
   },
   {
     slug: "construction-security",

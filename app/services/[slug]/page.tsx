@@ -9,6 +9,8 @@ import HeroWithForm from "@/components/HeroWithForm";
 import { ARMED_VS_UNARMED_ARTICLE } from "@/data/articles";
 import { ARTICLES_BY_HUB } from "@/data/gap-articles";
 
+const BASE_URL = "https://www.rrsecurityguards.com";
+
 export function generateStaticParams() {
   return SERVICE_SLUGS.map((slug) => ({ slug }));
 }
@@ -25,11 +27,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     });
   }
 
-  return buildPageMetadata({
+  const meta = buildPageMetadata({
     title: service.metaTitle,
     description: service.metaDescription,
     path: `/services/${slug}`,
   });
+  // New hubs: absolute title (no brand suffix) to stay within 60 characters
+  if (slug === "live-video-monitoring" || slug === "temporary-security") {
+    return { ...meta, title: { absolute: service.metaTitle } };
+  }
+  return meta;
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -40,8 +47,39 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     notFound();
   }
 
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: service.title,
+      description: service.metaDescription,
+      url: `${BASE_URL}/services/${slug}`,
+      areaServed: { "@type": "State", name: "California" },
+      provider: { "@type": "Organization", name: "Rapid Response Security Guards", url: BASE_URL },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: service.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+        { "@type": "ListItem", position: 2, name: "Services", item: `${BASE_URL}/services` },
+        { "@type": "ListItem", position: 3, name: service.title, item: `${BASE_URL}/services/${slug}` },
+      ],
+    },
+  ];
+
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <HeroWithForm
         title={service.h1}
         subtitle={service.heroTagline}
@@ -87,6 +125,33 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
         </div>
       </section>
+
+      {service.body && (
+        <section className="section bg-white">
+          <div className="container max-w-4xl">
+            <nav aria-label="Breadcrumb" className="text-sm text-gray-500 mb-8">
+              <Link href="/" className="hover:text-primary">Home</Link>
+              <span className="mx-2">/</span>
+              <Link href="/services" className="hover:text-primary">Services</Link>
+              <span className="mx-2">/</span>
+              <span className="text-dark">{service.title}</span>
+            </nav>
+            {service.body.map((sec) => (
+              <div key={sec.heading} className="mb-10">
+                <h2 className="text-3xl font-bold mb-4 text-dark">{sec.heading}</h2>
+                {sec.paragraphs.map((para, i) => (
+                  <p key={i} className="text-gray-600 text-lg leading-relaxed mb-4">{para}</p>
+                ))}
+              </div>
+            ))}
+            <p className="text-gray-600 text-lg leading-relaxed">
+              Related services: <Link href="/services/mobile-patrol" className="text-primary underline font-medium">mobile patrol</Link>,{" "}
+              <Link href="/services/armed-security" className="text-primary underline font-medium">armed security</Link> and{" "}
+              <Link href="/services/unarmed-security" className="text-primary underline font-medium">unarmed security</Link>.
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* Industries Served */}
       <section className="section-sm bg-dark text-white content-lazy">
