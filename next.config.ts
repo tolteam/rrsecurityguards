@@ -31,6 +31,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Article moved into the armed-security silo (2026-12-19)
+      { source: "/services/armed-vs-unarmed-security-guards-orange-county", destination: "/services/armed-security/armed-vs-unarmed-security-guards", permanent: true },
       // Pruned /locations tree (2026-12-19): 301 to the closest service page / home
       { source: "/locations", destination: "/", permanent: true },
       { source: "/locations/:city/:service(armed-security|unarmed-security|mobile-patrol|fire-watch|construction-security|event-security|executive-protection|residential-security|loss-prevention)", destination: "/services/:service", permanent: true },

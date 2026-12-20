@@ -128,12 +128,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      {(slug === "armed-security" || slug === "unarmed-security") && (
+      {slug === "armed-security" && (
         <section className="section-sm bg-white border-t border-gray-100">
           <div className="container max-w-4xl">
-            <h2 className="text-2xl font-bold mb-3 text-dark">Related Guide</h2>
+            <h2 className="text-2xl font-bold mb-3 text-dark">Related Articles</h2>
             <p className="text-gray-600 text-lg">
-              Deciding between armed and unarmed coverage? Read{" "}
+              Deciding on the right level of coverage? Read{" "}
               <Link href={ARMED_VS_UNARMED_ARTICLE.path} className="text-primary underline font-medium">
                 Armed vs. Unarmed Security Guards in Orange County
               </Link>.

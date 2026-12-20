@@ -46,7 +46,8 @@ const jsonLd = [
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
       { "@type": "ListItem", position: 2, name: "Services", item: `${BASE_URL}/services` },
-      { "@type": "ListItem", position: 3, name: ARTICLE.title, item: `${BASE_URL}${ARTICLE.path}` },
+      { "@type": "ListItem", position: 3, name: "Armed Security", item: `${BASE_URL}/services/armed-security` },
+      { "@type": "ListItem", position: 4, name: ARTICLE.title, item: `${BASE_URL}${ARTICLE.path}` },
     ],
   },
 ];
@@ -81,6 +82,8 @@ export default function ArmedVsUnarmedArticlePage() {
             <Link href="/" className="hover:text-primary">Home</Link>
             <span className="mx-2">/</span>
             <Link href="/services" className="hover:text-primary">Services</Link>
+            <span className="mx-2">/</span>
+            <Link href="/services/armed-security" className="hover:text-primary">Armed Security</Link>
             <span className="mx-2">/</span>
             <span className="text-dark">Armed vs. Unarmed Security Guards</span>
           </nav>

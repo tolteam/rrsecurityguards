@@ -28,11 +28,11 @@ const robotoSlab = Roboto_Slab({
 
 export const metadata: Metadata = {
   title: {
-    default: "Security Guard Services in Orange, CA | Rapid Response Security Guards",
+    default: "Security Guard Services Orange CA | Armed & Unarmed Guards",
     template: "%s | Rapid Response Security Guards",
   },
   description:
-    "Licensed & insured security guard services in Orange and Orange County. Armed and unarmed guards, mobile patrol, fire watch, event security, and construction site security. Get a free quote today.",
+"Armed and unarmed security guard services in Orange and Orange County. Licensed guards for events, construction, patrol and fire watch. Get a quote.",
   keywords: [
     "security guard services Orange",
     "security company Orange County",
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.rrsecurityguards.com",
     siteName: "Rapid Response Security Guards",
-    title: "Security Guard Services in Orange, CA | Rapid Response Security Guards",
+    title: "Security Guard Services Orange CA | Armed & Unarmed Guards",
     description:
-      "Licensed & insured security guard services in Orange and Orange County. Armed and unarmed guards, mobile patrol, fire watch, event security, and construction site security.",
+      "Armed and unarmed security guard services in Orange and Orange County. Licensed guards for events, construction, patrol and fire watch. Get a quote.",
   },
   metadataBase: new URL("https://www.rrsecurityguards.com"),
   // verification: { google: 'YOUR_GSC_TOKEN_HERE' }, // Uncomment and fill when GSC token is available
