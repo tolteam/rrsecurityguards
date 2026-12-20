@@ -7,6 +7,7 @@ import { SERVICE_BY_SLUG } from "@/data/services";
 import { SERVICE_SLUGS } from "@/lib/routes";
 import HeroWithForm from "@/components/HeroWithForm";
 import { ARMED_VS_UNARMED_ARTICLE } from "@/data/articles";
+import { ARTICLES_BY_HUB } from "@/data/gap-articles";
 
 export function generateStaticParams() {
   return SERVICE_SLUGS.map((slug) => ({ slug }));
@@ -127,6 +128,23 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
         </div>
       </section>
+
+      {ARTICLES_BY_HUB[slug] && (
+        <section className="section-sm bg-white border-t border-gray-100">
+          <div className="container max-w-4xl">
+            <h2 className="text-2xl font-bold mb-3 text-dark">Related Articles</h2>
+            <ul className="text-lg space-y-2">
+              {ARTICLES_BY_HUB[slug].map((art) => (
+                <li key={art.path}>
+                  <Link href={art.path} className="text-primary underline font-medium">
+                    {art.h1}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {slug === "armed-security" && (
         <section className="section-sm bg-white border-t border-gray-100">

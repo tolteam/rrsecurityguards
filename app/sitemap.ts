@@ -3,6 +3,7 @@ import { SERVICES } from '@/data/services';
 import { INDUSTRIES } from '@/data/industries';
 import { SERVICE_SLUGS } from '@/lib/routes';
 import { ARMED_VS_UNARMED_ARTICLE } from '@/data/articles';
+import { GAP_ARTICLES } from '@/data/gap-articles';
 
 const BASE_URL = 'https://www.rrsecurityguards.com';
 
@@ -64,6 +65,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     },
+    ...GAP_ARTICLES.map((a) => ({
+      url: `${BASE_URL}${a.path}`,
+      lastModified: new Date(a.datePublished),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
   ];
 
   // ── Industries Hub ──
